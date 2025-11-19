@@ -170,20 +170,20 @@ AR(Autoregressive) 모델과 DNN을 혼합하여
 → Accuracy 상승
 
 <h5> 추가 조사 ② — 시계열 평가 지표 심화 </h5>
-📌 MAE
+- MAE
 
 절댓값 기반 → 이상치(outlier)에 비교적 강함
 
-📌 RMSE
+- RMSE
 
 오차 제곱 → 큰 오차에 민감 (예측 안정성 판단)
 
-📌 MAPE
+- MAPE
 
 백분율 기반 → 값의 규모가 달라져도 비교 가능
 시간대별 매출/트래픽 예측에서 자주 사용
 
-🧪 추가 코드 실습: LSTM 기반으로 8~9장을 넘어선 더 좋은 예측 모델 만들기
+---- 추가 코드 실습: LSTM 기반으로 8~9장을 넘어선 더 좋은 예측 모델 만들기
 데이터 준비
 import numpy as np
 import tensorflow as tf
